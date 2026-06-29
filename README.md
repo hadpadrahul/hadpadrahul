@@ -8,9 +8,11 @@ Building reliable software through practical engineering.
 
 ## About
 
-I'm an early-career Backend & Systems Engineer with hands-on experience building backend systems, deploying applications on Linux servers, and solving practical engineering problems.
+I'm an early-career Backend & Systems Engineer with hands-on experience building backend applications, deploying services on Linux servers, and solving practical engineering problems.
 
-I enjoy translating business requirements into reliable software through backend architecture, API design, deployment, debugging, and continuous improvement.
+My work focuses on translating business requirements into reliable software through backend architecture, REST APIs, deployment, debugging, and continuous improvement.
+
+I'm particularly interested in backend engineering, systems engineering, and modern software infrastructure.
 
 ---
 
@@ -24,14 +26,14 @@ I enjoy translating business requirements into reliable software through backend
 - Django
 - Django REST Framework
 - FastAPI
+- REST APIs
 
 ### Databases
 - PostgreSQL
 - SQLite
-- Supabase
 
 ### Infrastructure
-- Linux
+- Linux (Ubuntu)
 - Docker
 - Docker Compose
 - Nginx
@@ -39,40 +41,65 @@ I enjoy translating business requirements into reliable software through backend
 - Tailscale
 - Cloudflare Tunnel
 
-### Tools
+### Engineering Toolkit
 - Git
 - GitHub
-- Pytest
+- GitHub Actions
+- Bruno
+- REST Client (VS Code)
 - Swagger / OpenAPI
+- Pytest
 
 ---
 
 ## Featured Projects
 
 ### Jewellery Billing System
-Multi-tenant billing platform with RBAC, inventory management, invoicing, POS workflows, REST APIs, deployment-ready architecture, and technical documentation.
 
-### WorkLog
-Desktop productivity tracker featuring offline-first storage, scheduled task prompts, role-based access, screenshot support, and Supabase synchronization.
+A multi-tenant billing platform built with Django and Django REST Framework featuring inventory management, billing, invoicing, role-based access control, REST APIs, and deployment-ready architecture.
 
-### Deepfake Audio Detection
-Explainable AI project focused on detecting AI-generated audio using deep learning and explainability techniques.
+**Tech:** Django, DRF, PostgreSQL
 
 ---
 
-## Currently Learning
+### WorkLog
+
+An internal desktop productivity tracker supporting check-in/check-out, hourly task prompts, offline-first SQLite storage, Supabase synchronization, and Windows packaging.
+
+**Tech:** Python, SQLite, Supabase
+
+---
+
+### DFXAI – Explainable Audio Forensics
+
+A research-oriented platform for detecting AI-generated audio using pretrained deep learning models with explainability techniques and structured forensic reporting.
+
+**Tech:** FastAPI, PyTorch, Librosa, Grad-CAM
+
+---
+
+## Current Focus
+
+I'm currently strengthening my skills in:
 
 - GitHub Actions (CI/CD)
 - Monitoring & Observability
 - Kubernetes Fundamentals
 - Writing cleaner and more maintainable Python
+- Backend architecture and deployment practices
+
+---
+
+## Engineering Philosophy
+
+I enjoy understanding systems end-to-end—from backend architecture and API design to deployment, debugging, and production reliability.
+
+I believe software engineering is about solving real problems through thoughtful design, practical implementation, and continuous learning.
 
 ---
 
 ## Connect
 
-LinkedIn:
-https://linkedin.com/in/hadpadrahul
-
-Email:
-rahulnhadpad@gmail.com
+- LinkedIn: https://linkedin.com/in/hadpadrahul
+- GitHub: https://github.com/hadpadrahul
+- Email: rahulnhadpad@gmail.com
