@@ -46,7 +46,7 @@ I'm particularly interested in backend engineering, systems engineering, and mod
 - GitHub
 - GitHub Actions
 - Bruno
-- REST Client (VS Code)
+- REST Client / Curl
 - Swagger / OpenAPI
 - Pytest
 
@@ -92,7 +92,7 @@ I'm currently strengthening my skills in:
 
 ## Engineering Philosophy
 
-I enjoy understanding systems end-to-end—from backend architecture and API design to deployment, debugging, and production reliability.
+I enjoy understanding systems end-to-end from backend architecture and API design to deployment, debugging, and production reliability.
 
 I believe software engineering is about solving real problems through thoughtful design, practical implementation, and continuous learning.
 
